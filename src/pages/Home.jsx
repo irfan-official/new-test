@@ -1,7 +1,7 @@
 import React, { useContext, useEffect, useState, useMemo } from "react";
 import { Auth_Context } from "../context/AuthContext";
 import { Data_Context } from "../context/DataContext.jsx";
-import ClientFeedbackCard from "../components/clientFeedbackCard.jsx";
+import ClientFeedbackCard from "../components/ClientFeedbackCard.jsx";
 import usersFeedBackData from "../seeds/usersFeedback.js";
 import Marquee from "react-fast-marquee";
 import ClientFeedback from "../components/ClientFeedback.jsx";
